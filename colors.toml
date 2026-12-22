@@ -1,0 +1,33 @@
+mode = "dark"
+
+# Deep Woods: old forest after dark. Moss green over true black for OLED, with
+# firelight amber and bark browns.
+accent = "#9bb84a"
+selection = "#1b2410"
+muted = "#5a5c4a"
+
+background = "#000000"
+dark_background = "#000000"
+darker_background = "#000000"
+lighter_background = "#0b0e08"
+
+foreground = "#dcd8c4"
+dark_foreground = "#8f8c78"
+light_foreground = "#e8e4d2"
+bright_foreground = "#f7f3e4"
+
+red = "#d0593a"
+yellow = "#e2b04a"
+orange = "#e0853c"
+green = "#8fb050"
+cyan = "#7fb09a"
+blue = "#86a0a8"
+magenta = "#b5859a"
+brown = "#96704a"
+
+bright_red = "#e87c5a"
+bright_yellow = "#f2cb78"
+bright_green = "#b2d070"
+bright_cyan = "#a2ccb8"
+bright_blue = "#a8bfc6"
+bright_magenta = "#d0a6b8"
